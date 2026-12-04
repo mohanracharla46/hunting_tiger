@@ -56,12 +56,26 @@ export default function BrandStory() {
             </h2>
 
             <p style={{ fontSize: '1.1rem', marginBottom: '1.25rem', color: 'var(--charcoal)', fontWeight: 500 }}>
-              Marketed by <strong>KSM AND CO.</strong> (Nagarjuna Nagar, Vijayawada, AP), <strong>Hunting Tiger</strong> was forged to solve everyday pest hassles for millions of Indian households.
+              Marketed by <strong>KSM AND CO.</strong>, <strong>Hunting Tiger</strong> was forged to solve everyday pest hassles for millions of Indian households.
             </p>
 
-            <p style={{ fontSize: '1rem', marginBottom: '1.5rem', color: 'var(--stone-grey)' }}>
-              Anti-Mosquito Agarbatti (Govt Approved formula), Rechargeable Mosquito Bats/Racquets - with Warranty, Full night Protection Coils and 3-IN-1 Cockroach Chalk - engineered for relentless Pest Protection by KSM AND CO. Vijayawada.
-            </p>
+            <ul
+              style={{
+                fontSize: '1rem',
+                marginBottom: '1.5rem',
+                color: 'var(--stone-grey)',
+                paddingLeft: '1.25rem',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '0.4rem',
+                lineHeight: 1.5,
+              }}
+            >
+              <li>Anti-Mosquito Agarbatti (Govt Approved formula),</li>
+              <li>Rechargeable Mosquito Bats/Racquets - with Warranty,</li>
+              <li>Full night Protection Coils and 3-IN-1 Cockroach Chalk.</li>
+              <li>Engineered for relentless Pest Protection by KSM AND CO. Vijayawada.</li>
+            </ul>
 
             {/* Feature Cards Grid */}
             <div
@@ -165,7 +179,7 @@ export default function BrandStory() {
                   Full-Night Protection
                 </h4>
                 <p style={{ fontSize: '0.78rem', color: 'var(--stone-grey)', margin: 0, lineHeight: 1.35 }}>
-                  12-hour continuous slow-burn shield
+                  Continuous Slow-Burn Shield
                 </p>
               </motion.div>
 
@@ -176,7 +190,7 @@ export default function BrandStory() {
                 style={{
                   backgroundColor: 'var(--white)',
                   boxShadow: '0 4px 12px rgba(0,0,0,0.04)',
-                  padding: '1.1rem 0.85rem',
+                  padding: '1.1rem 0.65rem',
                   borderRadius: '6px',
                   borderTop: '3px solid var(--herbal-green)',
                   display: 'flex',
@@ -212,8 +226,8 @@ export default function BrandStory() {
                 >
                   Friendly Aroma
                 </h4>
-                <p style={{ fontSize: '0.78rem', color: 'var(--stone-grey)', margin: 0, lineHeight: 1.35 }}>
-                  Pleasant herbal soothing fragrance
+                <p style={{ fontSize: '0.73rem', color: 'var(--stone-grey)', margin: 0, lineHeight: 1.35, whiteSpace: 'nowrap' }}>
+                  Pleasant &amp; Soothing Fragrance
                 </p>
               </motion.div>
             </div>
