@@ -21,8 +21,6 @@ export default function Header({ onOpenEnquiry }) {
   const navItems = [
     { label: 'Products', href: '#products' },
     { label: 'Why Hunting Tiger', href: '#why-us' },
-    { label: 'Where to Buy', href: '#where-to-buy' },
-    { label: 'Contact', href: '#contact' },
   ];
 
   return (

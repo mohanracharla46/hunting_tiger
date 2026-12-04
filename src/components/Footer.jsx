@@ -19,9 +19,6 @@ export default function Footer() {
           {/* Brand Col */}
           <div>
             <BrandLogos style={{ marginBottom: '1.25rem', padding: '0.35rem 0.75rem' }} />
-            <p style={{ fontSize: '0.9rem', color: '#A0A09A', lineHeight: 1.6, marginBottom: '1.5rem' }}>
-              Heavy-duty household pest protection products. From electric mosquito swatter racquets to 12-hour protection coils, herbal incense sticks, and 3-in-1 Garuda Rekha roach chalk.
-            </p>
             <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
               <a
                 href="https://wa.me/917842338899"
@@ -107,8 +104,6 @@ export default function Footer() {
               <li><a href="#products" style={{ color: '#C0C0BA' }}>Product Range</a></li>
               <li><a href="#about" style={{ color: '#C0C0BA' }}>Brand Story</a></li>
               <li><a href="#why-us" style={{ color: '#C0C0BA' }}>Why Hunting Tiger</a></li>
-              <li><a href="#where-to-buy" style={{ color: '#C0C0BA' }}>Where to Buy</a></li>
-              <li><a href="#contact" style={{ color: '#C0C0BA' }}>Distributor Contact</a></li>
             </ul>
           </div>
 
@@ -118,10 +113,10 @@ export default function Footer() {
               PRODUCT LINES
             </h4>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.75rem', fontSize: '0.92rem' }}>
-              <li><a href="#products" style={{ color: '#C0C0BA' }}>Mosquito Bats / Rackets</a></li>
-              <li><a href="#products" style={{ color: '#C0C0BA' }}>Full Night Coils</a></li>
-              <li><a href="#products" style={{ color: '#C0C0BA' }}>Garuda Rekha 3-in-1 Chalk</a></li>
-              <li><a href="#products" style={{ color: '#C0C0BA' }}>30-Coil Power Booster</a></li>
+              <li><a href="#products" style={{ color: '#C0C0BA' }}>Anti-Mosquito Agarbatti</a></li>
+              <li><a href="#products" style={{ color: '#C0C0BA' }}>Mosquito Bats / Racquets</a></li>
+              <li><a href="#products" style={{ color: '#C0C0BA' }}>Mosquito Coils (Full Night Protection)</a></li>
+              <li><a href="#products" style={{ color: '#C0C0BA' }}>3-in-1 Cockroach Chalk</a></li>
             </ul>
           </div>
 

@@ -26,14 +26,12 @@ export default function Hero({ onOpenEnquiry }) {
   const heroVideos = [
     {
       src: '/videos/hero.mp4',
-      badge: 'FLAGSHIP COMMERCIAL • KSM AND CO.',
-      badgeBg: 'var(--golden-yellow)',
-      badgeColor: 'var(--charcoal)',
+      badge: null,
       delay: 0.2,
     },
     {
       src: '/videos/hero2.mp4',
-      badge: 'BRAND COMMERCIAL • TIDY TOUCH',
+      badge: 'Coming soon...',
       badgeBg: 'var(--tiger-red)',
       badgeColor: 'var(--white)',
       delay: 0.35,
@@ -45,8 +43,11 @@ export default function Hero({ onOpenEnquiry }) {
       style={{
         backgroundColor: 'var(--deep-navy)',
         color: 'var(--cream)',
-        paddingTop: '7.5rem',
-        paddingBottom: '5rem',
+        paddingTop: '5.75rem',
+        paddingBottom: '2rem',
+        minHeight: '100vh',
+        display: 'flex',
+        alignItems: 'center',
         position: 'relative',
         overflow: 'hidden',
       }}
@@ -55,8 +56,8 @@ export default function Hero({ onOpenEnquiry }) {
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: '1.05fr 1fr',
-            gap: '3.5rem',
+            gridTemplateColumns: '1.1fr 0.9fr',
+            gap: '2.5rem',
             alignItems: 'center',
           }}
           className="hero-grid"
@@ -70,10 +71,10 @@ export default function Hero({ onOpenEnquiry }) {
             <motion.h1
               variants={itemVariants}
               style={{
-                fontSize: 'clamp(2.1rem, 6.5vw, 4.8rem)',
-                lineHeight: 1.05,
+                fontSize: 'clamp(1.75rem, 3.4vw, 2.95rem)',
+                lineHeight: 1.08,
                 color: 'var(--white)',
-                marginBottom: '1.25rem',
+                marginBottom: '0.85rem',
                 letterSpacing: '0.02em',
               }}
             >
@@ -84,38 +85,38 @@ export default function Hero({ onOpenEnquiry }) {
             <motion.div
               variants={itemVariants}
               style={{
-                marginBottom: '2rem',
-                maxWidth: '600px',
+                marginBottom: '1.25rem',
+                maxWidth: '580px',
                 opacity: 0.95,
               }}
             >
               <p
                 style={{
-                  fontSize: '1.02rem',
+                  fontSize: '0.94rem',
                   color: 'var(--cream)',
-                  lineHeight: 1.6,
+                  lineHeight: 1.5,
                   fontWeight: 400,
-                  marginBottom: '0.75rem',
+                  marginBottom: '0.55rem',
                 }}
               >
                 KSM AND CO has launched Hunting Tiger Brand in 2020 currently experiencing rapid growth in Pest management solutions with low price point across Andhra Pradesh and Telangana.
               </p>
               <p
                 style={{
-                  fontSize: '1.02rem',
+                  fontSize: '0.94rem',
                   color: 'var(--cream)',
-                  lineHeight: 1.6,
+                  lineHeight: 1.5,
                   fontWeight: 400,
-                  marginBottom: '0.75rem',
+                  marginBottom: '0.55rem',
                 }}
               >
                 KSM AND CO; Based in South India, we specialize in engineering high-performance, heavy-duty defences designed to eradicate both flying and crawling insects.
               </p>
               <p
                 style={{
-                  fontSize: '1.02rem',
+                  fontSize: '0.94rem',
                   color: 'var(--cream)',
-                  lineHeight: 1.6,
+                  lineHeight: 1.5,
                   fontWeight: 400,
                   marginBottom: 0,
                 }}
@@ -124,24 +125,15 @@ export default function Hero({ onOpenEnquiry }) {
               </p>
             </motion.div>
 
-            <motion.div variants={itemVariants} className="hero-btn-group" style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', marginBottom: '2.5rem' }}>
+            <motion.div variants={itemVariants} className="hero-btn-group" style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', marginBottom: '1.25rem' }}>
               <motion.a
                 whileHover={{ scale: 1.04 }}
                 whileTap={{ scale: 0.96 }}
                 href="#products"
                 className="btn btn-primary"
-                style={{ padding: '0.95rem 2rem', fontSize: '1.15rem' }}
+                style={{ padding: '0.8rem 1.75rem', fontSize: '1.05rem' }}
               >
-                View Product Range <ArrowRight size={20} />
-              </motion.a>
-              <motion.a
-                whileHover={{ scale: 1.04 }}
-                whileTap={{ scale: 0.96 }}
-                href="#where-to-buy"
-                className="btn btn-secondary"
-                style={{ padding: '0.95rem 2rem', fontSize: '1.15rem' }}
-              >
-                Find a Dealer
+                View Product Range <ArrowRight size={18} />
               </motion.a>
             </motion.div>
 
@@ -152,53 +144,53 @@ export default function Hero({ onOpenEnquiry }) {
               style={{
                 display: 'flex',
                 flexWrap: 'wrap',
-                gap: '0.75rem',
-                paddingTop: '0.5rem',
+                gap: '0.65rem',
+                paddingTop: '0.25rem',
               }}
             >
               <div
                 style={{
                   display: 'flex',
                   alignItems: 'center',
-                  gap: '0.5rem',
+                  gap: '0.45rem',
                   backgroundColor: 'rgba(255, 255, 255, 0.08)',
-                  padding: '0.45rem 0.85rem',
+                  padding: '0.4rem 0.8rem',
                   borderRadius: '3px',
-                  fontSize: '0.88rem',
+                  fontSize: '0.85rem',
                   color: 'var(--cream)',
                 }}
               >
-                <ShieldCheck size={18} color="var(--golden-yellow)" />
-                <span><strong>ISO 9001:2015</strong> Certified</span>
-              </div>
-              <div
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '0.5rem',
-                  backgroundColor: 'rgba(255, 255, 255, 0.08)',
-                  padding: '0.45rem 0.85rem',
-                  borderRadius: '3px',
-                  fontSize: '0.88rem',
-                  color: 'var(--cream)',
-                }}
-              >
-                <Landmark size={18} color="#4EBA4E" />
+                <Landmark size={17} color="#4EBA4E" />
                 <span><strong>Govt Approved</strong> Formula</span>
               </div>
               <div
                 style={{
                   display: 'flex',
                   alignItems: 'center',
-                  gap: '0.5rem',
+                  gap: '0.45rem',
                   backgroundColor: 'rgba(255, 255, 255, 0.08)',
-                  padding: '0.45rem 0.85rem',
+                  padding: '0.4rem 0.8rem',
                   borderRadius: '3px',
-                  fontSize: '0.88rem',
+                  fontSize: '0.85rem',
                   color: 'var(--cream)',
                 }}
               >
-                <MapPin size={18} color="var(--tiger-red)" />
+                <ShieldCheck size={17} color="var(--golden-yellow)" />
+                <span><strong>ISO 9001:2015</strong> Certified</span>
+              </div>
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '0.45rem',
+                  backgroundColor: 'rgba(255, 255, 255, 0.08)',
+                  padding: '0.4rem 0.8rem',
+                  borderRadius: '3px',
+                  fontSize: '0.85rem',
+                  color: 'var(--cream)',
+                }}
+              >
+                <MapPin size={17} color="var(--tiger-red)" />
                 <span><strong>AP & TS</strong> Network</span>
               </div>
             </motion.div>
@@ -206,20 +198,22 @@ export default function Hero({ onOpenEnquiry }) {
 
           {/* Right Dual Video Showcase */}
           <div
+            className="hero-videos-col"
             style={{
               position: 'relative',
               width: '100%',
               display: 'flex',
               justifyContent: 'center',
+              marginTop: '-0.75rem',
             }}
           >
             <div
               style={{
                 display: 'flex',
                 flexDirection: 'column',
-                gap: '1.25rem',
+                gap: '0.9rem',
                 width: '100%',
-                maxWidth: '520px',
+                maxWidth: '410px',
               }}
             >
               {heroVideos.map((video) => (
@@ -260,22 +254,24 @@ export default function Hero({ onOpenEnquiry }) {
                   />
 
                   {/* Badge Overlay */}
-                  <div
-                    style={{
-                      position: 'absolute',
-                      bottom: '0',
-                      right: '0',
-                      backgroundColor: video.badgeBg,
-                      color: video.badgeColor,
-                      padding: '0.4rem 0.9rem',
-                      fontFamily: 'var(--font-display)',
-                      fontWeight: 700,
-                      fontSize: '0.82rem',
-                      letterSpacing: '0.05em',
-                    }}
-                  >
-                    {video.badge}
-                  </div>
+                  {video.badge && (
+                    <div
+                      style={{
+                        position: 'absolute',
+                        bottom: '0',
+                        right: '0',
+                        backgroundColor: video.badgeBg,
+                        color: video.badgeColor,
+                        padding: '0.35rem 0.85rem',
+                        fontFamily: 'var(--font-display)',
+                        fontWeight: 700,
+                        fontSize: '0.8rem',
+                        letterSpacing: '0.05em',
+                      }}
+                    >
+                      {video.badge}
+                    </div>
+                  )}
                 </motion.div>
               ))}
             </div>
@@ -289,6 +285,7 @@ export default function Hero({ onOpenEnquiry }) {
           .hero-grid { grid-template-columns: 1fr !important; text-align: center; justify-items: center; }
           .hero-grid p { margin-left: auto; margin-right: auto; }
           .hero-grid div:first-child { display: flex; flex-direction: column; align-items: center; width: 100%; }
+          .hero-videos-col { margin-top: 0 !important; }
         }
         @media (max-width: 600px) {
           .hero-btn-group { width: 100%; flex-direction: column; gap: 0.75rem !important; }
