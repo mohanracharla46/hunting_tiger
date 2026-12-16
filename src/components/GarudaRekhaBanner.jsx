@@ -33,24 +33,6 @@ export default function GarudaRekhaBanner({ onEnquire }) {
           }}
           className="garuda-split"
         >
-          {/* Yellow Badge */}
-          <div
-            style={{
-              position: 'absolute',
-              top: 0,
-              right: 0,
-              backgroundColor: 'var(--tiger-red)',
-              color: 'var(--white)',
-              fontFamily: 'var(--font-display)',
-              fontWeight: 700,
-              padding: '0.4rem 1.25rem',
-              fontSize: '1rem',
-              letterSpacing: '0.05em',
-            }}
-          >
-            BESTSELLER • ₹15 ONLY
-          </div>
-
           <div>
             <div className="section-tag" style={{ backgroundColor: 'var(--golden-yellow)', color: 'var(--charcoal)' }}>
               SPECIALITY PEST FORMULA
